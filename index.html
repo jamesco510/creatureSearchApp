@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>RPG Creature Search App</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>RPG Creature Search App</h1>
+        <label for="search-input" class="search-label">Search for a creature:</label>
+        <input type="text" id="search-input" class="search-input" required="required">
+        <br>
+        <button id="search-button" class="search-button">Search</button>
+        <div id="creature-info" class="creature-info">
+            <h2 id="creature-name"></h2><span id="creature-id" class="creature-id"></span>
+            <br>
+            <span id="weight" class="weight"></span>
+            <br>
+            <span id="height" class="height"></span>
+            <br>
+            <span id="types" class="types"></span>
+        </div>
+        <table id="creature-stats" class="creature-stats">
+            <thead>
+                <tr>
+                    <th>Base</th>
+                    <th>Stats</th>
+                </tr>
+            </thead>
+            <tbody id="stats-body" class="stats-body">
+                <tr>
+                    <td>HP</td>
+                    <td id="hp" class="hp"></td>
+                </tr>
+                <tr>
+                    <td>Attack</td>
+                    <td id="attack" class="attack"></td>
+                </tr>
+                <tr>
+                    <td>Defense</td>
+                    <td id="defense" class="defense"></td>
+                </tr>
+                <tr>
+                    <td>Special Attack</td>
+                    <td id="special-attack" class="special-attack"></td>
+                </tr>
+                <tr>
+                    <td>Special Defense</td>
+                    <td id="special-defense" class="special-defense"></td>
+                </tr>
+                <tr>
+                    <td>Speed</td>
+                    <td id="speed" class="speed"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
